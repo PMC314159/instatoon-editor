@@ -1,0 +1,6 @@
+.vercel/
+node_modules/
+qa-*.png
+qa-*.cutgl
+__pycache__/
+*.log

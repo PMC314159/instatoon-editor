@@ -1,0 +1,10 @@
+.git/
+qa.cjs
+qa-*.png
+qa-*.cutgl
+*.py
+*.ps1
+*.cmd
+README.md
+node_modules/
+__pycache__/
