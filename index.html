@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="cutgl-editor"><title>컷글 · 인스타툰 글씨 편집기</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><div class="brand"><span class="brand-icon">컷</span><h1>컷글</h1><span class="divider"></span><span>인스타툰 글씨 편집기</span></div><div class="header-actions"><span id="saveStatus">브라우저에서만 작업해요</span><button id="openProject">작업 불러오기</button><button id="saveProject">작업 저장</button><button class="primary" id="export">↓ PNG 저장</button></div></header>
+<header><div class="brand"><span class="brand-icon">컷</span><h1>컷글</h1><span class="divider"></span><span>인스타툰 글씨 편집기</span></div><div class="header-actions"><span id="saveStatus">브라우저에서만 작업해요</span><button id="openProject">작업 불러오기</button><button id="saveProject">작업 저장</button><select id="exportFormat" aria-label="저장 형식" style="width:70px;margin:0"><option value="png">PNG</option><option value="jpg">JPG</option></select><button class="primary" id="export">↓ PNG 저장</button></div></header>
 <main>
 <aside class="left"><section><div class="section-head"><h2>이미지</h2><button class="small" id="uploadMore">＋ 추가</button></div><button id="upload" class="upload"><span>↥</span>이미지 올리기<small>클릭하거나 여기에 끌어 놓으세요</small></button><div id="pages" class="pages"></div></section>
 <section><h2>글상자 추가</h2><div class="presets"><button data-add="title"><b>가</b><span>제목</span></button><button data-add="dialogue"><b>가</b><span>대사</span></button><button data-add="narration"><b>가</b><span>나레이션</span></button><button data-add="effect"><b>쾅!</b><span>효과음</span></button></div></section>
